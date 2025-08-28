@@ -1,36 +1,167 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ShoeStore - E-commerce Website
 
-## Getting Started
+A modern, responsive e-commerce website built with Next.js, shadcn/ui, and Tailwind CSS for selling premium footwear.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Modern Design**: Clean, responsive UI built with shadcn/ui components
+- **Product Catalog**: Browse and search through shoe collections
+- **Shopping Cart**: Add items, manage quantities, and checkout
+- **User Accounts**: Profile management and order history
+- **Responsive Layout**: Mobile-first design that works on all devices
+- **Category Filtering**: Browse shoes by type (Running, Casual, Formal, etc.)
+- **Search Functionality**: Find products quickly with search and filters
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 14 with App Router
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui
+- **Icons**: Lucide React
+- **TypeScript**: Full type safety
+- **Form Handling**: React Hook Form with Zod validation
+
+## 📁 Project Structure
+
+```
+src/
+├── app/                    # Next.js app router pages
+│   ├── account/           # User account management
+│   ├── cart/              # Shopping cart
+│   ├── products/          # Product catalog
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Homepage
+├── components/            # Reusable components
+│   ├── layout/            # Layout components (Header, Footer, etc.)
+│   ├── product/           # Product-related components
+│   └── ui/                # shadcn/ui components
+├── lib/                   # Utility functions and types
+└── styles/                # Additional styling
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Node.js 18+ 
+- npm or yarn
 
-## Learn More
+### Installation
 
-To learn more about Next.js, take a look at the following resources:
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd shoe-store
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Run the development server:
+```bash
+npm run dev
+```
 
-## Deploy on Vercel
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📱 Pages
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Homepage** (`/`): Hero section, featured products, and categories
+- **Products** (`/products`): Complete product catalog with filtering
+- **Cart** (`/cart`): Shopping cart with order summary
+- **Account** (`/account`): User profile and order management
+
+## 🎨 Components
+
+### Layout Components
+- `Header`: Navigation, search, and cart icon
+- `Footer`: Company info, links, and newsletter signup
+- `Hero`: Main homepage banner with call-to-action
+
+### Product Components
+- `ProductCard`: Individual product display with add to cart
+- `FeaturedProducts`: Showcase of highlighted products
+- `Categories`: Browse shoes by category
+
+### UI Components
+- All shadcn/ui components (Button, Card, Input, etc.)
+- Custom styling with Tailwind CSS
+
+## 🔧 Customization
+
+### Colors and Theme
+The project uses CSS variables for theming. Customize colors in `src/app/globals.css`:
+
+```css
+:root {
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  /* ... other color variables */
+}
+```
+
+### Adding New Components
+1. Create components in the appropriate directory under `src/components/`
+2. Import and use them in your pages
+3. Follow the existing component patterns and styling
+
+## 📦 Adding shadcn/ui Components
+
+To add new shadcn/ui components:
+
+```bash
+npx shadcn@latest add <component-name>
+```
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy automatically on push
+
+### Other Platforms
+The project can be deployed to any platform that supports Next.js:
+- Netlify
+- Railway
+- AWS Amplify
+- Docker containers
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🆘 Support
+
+If you encounter any issues or have questions:
+1. Check the [Next.js documentation](https://nextjs.org/docs)
+2. Review [shadcn/ui documentation](https://ui.shadcn.com/)
+3. Open an issue in the repository
+
+## 🔮 Future Enhancements
+
+- [ ] User authentication and authorization
+- [ ] Payment processing integration
+- [ ] Product reviews and ratings
+- [ ] Wishlist functionality
+- [ ] Advanced filtering and sorting
+- [ ] Inventory management
+- [ ] Admin dashboard
+- [ ] Email notifications
+- [ ] Multi-language support
+- [ ] PWA capabilities
+
+---
+
+Built with ❤️ using Next.js, shadcn/ui, and Tailwind CSS

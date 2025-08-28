@@ -39,3 +39,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+SENIOR_FRONTEND_INTERVIEW_GUIDE.md
